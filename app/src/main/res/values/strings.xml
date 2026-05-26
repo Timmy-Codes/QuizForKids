@@ -1,0 +1,26 @@
+<resources>
+    <string name="AppName">Quiz for Kids</string>
+    <string name="Username">Username</string>
+    <string name="Email">Email</string>
+    <string name="Password">Password</string>
+    <string name="ConfirmPassword">Confirm password</string>
+    <string name="QuizTitle">Quiz For\nKids</string>
+    <string name="SignUp">REGISTER</string>
+    <string name="HaveAccount">Already have an account?</string>
+    <string name="Register">Enter your details to register</string>
+    <string name="LoginHere">LOGIN HERE</string>
+    <string name="Login">LOGIN</string>
+    <string name="EnterAccountDetails">Enter account details to login</string>
+    <string name="Rules">Quiz Guide</string>
+    <string name="ExitQuiz">FINISH</string>
+    <string name="QuizRules">There are 4 randomly generated questions in each quiz\n\n
+        The Animal quiz is a series of pictures where you must identify the kind of animal and type your text answer in the space provided.
+        Answers need only refer to the type of animal, i.e., bird, fish, monkey NOT the specific names of birds, fish or monkeys etc.\n\n
+        The Cartoon quiz is a series of pictures with questions relating to main characters of cartoon shows.
+        This quiz is multiple choice, where you are give 3 possible responses and you can select only 1 by clicking on the corresponding button.\n\n
+        In both quiz\'s, you are able to go back and forth between questions until you are ready to press the \"submit answers\" button and log your attempt and finish the quiz.\n\n
+        BEWARE!! Any questions not answered will be deemed incorrect, and no warning of missing answers is given when you submit.\n
+        Correct answers are worth +3 points each, while incorrect answers  cost -1 point.\n\n
+        You can exit the quiz at any time by clicking the back arrow in the top left of the screen, this will return you to the home menu without logging your attempt.\n\n
+        GOOD LUCK AND HAVE FUN!!</string>
+</resources>
